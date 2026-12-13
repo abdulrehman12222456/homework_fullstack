@@ -8,6 +8,7 @@ const { clientUrl, isProduction } = require('./config/env');
 const { apiLimiter } = require('./middleware/rateLimit');
 const { notFound, errorHandler } = require('./middleware/errorHandler');
 const routes = require('./routes');
+const connectDB = require('./config/db');
 
 const app = express();
 
@@ -32,6 +33,16 @@ app.use(cookieParser());
 app.use(mongoSanitize());
 
 if (!isProduction) app.use(morgan('dev'));
+
+// On Vercel only this file runs (not server.js), so connect before each API request
+app.use('/api', async (req, res, next) => {
+  try {
+    await connectDB();
+    next();
+  } catch (err) {
+    next(err);
+  }
+});
 
 app.use('/api', apiLimiter, routes);
 
