@@ -1,0 +1,54 @@
+.bar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 36px;
+}
+
+.searchRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1018px) max-content;
+  justify-content: start;
+  gap: 16px;
+  align-items: center;
+}
+
+.search {
+  height: 54px;
+}
+
+/* Hide the browser's own clear button so the field looks like the design */
+.search::-webkit-search-cancel-button {
+  -webkit-appearance: none;
+}
+
+.filterRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  align-items: center;
+}
+
+.filter {
+  width: 300px;
+  max-width: 100%;
+}
+
+.filter:nth-child(3) {
+  width: 279px;
+}
+
+.reset {
+  height: 51px;
+  padding: 0 26px;
+}
+
+@media (max-width: 760px) {
+  .searchRow {
+    grid-template-columns: 1fr;
+  }
+  .filter,
+  .filter:nth-child(3) {
+    width: 100%;
+  }
+}

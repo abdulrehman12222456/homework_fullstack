@@ -1,0 +1,58 @@
+.header {
+  margin-bottom: 32px;
+}
+
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  color: var(--text-soft);
+  margin-bottom: 26px;
+}
+
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.title {
+  font-size: 47px;
+  line-height: 1.15;
+  font-weight: 700;
+  color: var(--text);
+  margin-bottom: 26px;
+}
+
+.lead {
+  font-size: 17.5px;
+  line-height: 1.45;
+  color: var(--text-muted);
+}
+
+.md .title {
+  font-size: 41.5px;
+  margin-bottom: 20px;
+}
+
+.md .lead {
+  font-size: 16px;
+}
+
+@media (max-width: 640px) {
+  .eyebrow {
+    margin-bottom: 18px;
+  }
+  .title {
+    font-size: 36px;
+    margin-bottom: 16px;
+  }
+  .lead {
+    font-size: 17px;
+  }
+}

@@ -1,0 +1,98 @@
+.aside {
+  background: var(--tint);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-lg);
+  padding: 38px 32px 34px;
+}
+
+.proName {
+  margin-top: 24px;
+  font-size: 24px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.proService {
+  margin-top: 22px;
+  font-size: 16px;
+  color: var(--text-muted);
+}
+
+.proMeta {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 20px;
+  font-size: 13px;
+  color: var(--text-soft);
+}
+
+.price {
+  margin-top: 22px;
+  font-size: 32px;
+  font-weight: 700;
+  color: var(--text);
+}
+
+.priceNote {
+  margin-top: 20px;
+  font-size: 13px;
+  color: var(--text-muted);
+}
+
+.nextTitle {
+  margin-top: 28px;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.steps {
+  margin: 22px 0 0;
+  padding-left: 17px;
+  font-size: 14px;
+  line-height: 1.35;
+  color: var(--text-muted);
+}
+
+.note {
+  margin-top: 30px;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--text-muted);
+}
+
+.back {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text);
+  margin-bottom: 24px;
+}
+
+.back:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.formNote {
+  font-size: 12.5px;
+  color: var(--text-muted);
+  margin: 6px 0 30px;
+}
+
+/* Booking summary inside the success popup */
+.summary {
+  display: grid;
+  gap: 10px;
+  margin: 6px 0 4px;
+  font-size: 14.5px;
+  color: var(--text);
+}
+
+.summary .small {
+  font-size: 13px;
+  color: var(--text-muted);
+}
